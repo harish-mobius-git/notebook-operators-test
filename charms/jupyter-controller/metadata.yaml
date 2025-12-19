@@ -1,4 +1,4 @@
-name: jupyter-controller
+iname: jupyter-controller
 summary: Multi-user server for Jupyter notebooks
 description: Multi-user server for Jupyter notebooks
 docs: https://discourse.charmhub.io/t/10963
@@ -13,7 +13,7 @@ resources:
     type: oci-image
     description: 'Backing OCI image'
     auto-fetch: true
-    upstream-source: charmedkubeflow/notebook-controller:1.10.0-ef1fc67
+    upstream-source: harishmobius/notebook-controller:1.10.0-ef1fc67
 provides:
   metrics-endpoint:
     interface: prometheus_scrape
